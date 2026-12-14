@@ -13,6 +13,13 @@ harness caught six of my earlier headline results as overstated, and
 [the retraction record is public](https://neeljshah.github.io/court-vision/evidence/retractions/).
 Execution is paper only; no real order has been placed.
 
+New in December 2026: a football broadcast tracking work sample. An ordinary TV broadcast
+goes in and player positions on the pitch come out, with teams, shirt numbers, names and
+the ball. Seven full Premier League broadcasts have gone through it. Position accuracy in
+metres has not been scored yet.
+[Football tracking page](https://neeljshah.github.io/court-vision/soccer-tracking/) |
+[Tracking plan by sport](https://neeljshah.github.io/court-vision/tracking/)
+
 [Evidence site](https://neeljshah.github.io/court-vision/) |
 [LinkedIn](https://www.linkedin.com/in/neeljshah22/) |
 [Email](mailto:neeljshah22@gmail.com)
