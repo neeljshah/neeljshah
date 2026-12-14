@@ -18,7 +18,9 @@ goes in and player positions on the pitch come out, with teams, shirt numbers, n
 the ball. Seven full Premier League broadcasts have gone through it. Position accuracy in
 metres has not been scored yet.
 [Football tracking page](https://neeljshah.github.io/court-vision/soccer-tracking/) |
-[Tracking plan by sport](https://neeljshah.github.io/court-vision/tracking/)
+[Tracking plan by sport](https://neeljshah.github.io/court-vision/tracking/) |
+[Write-up](https://github.com/neeljshah/court-vision/blob/master/docs/FOOTBALL_TRACKING.md) |
+[Questions and answers](https://github.com/neeljshah/court-vision/blob/master/docs/FOOTBALL_TRACKING_QA.md)
 
 [Evidence site](https://neeljshah.github.io/court-vision/) |
 [LinkedIn](https://www.linkedin.com/in/neeljshah22/) |
